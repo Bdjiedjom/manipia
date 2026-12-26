@@ -81,7 +81,7 @@
   gsap.set('.loader', { clipPath: 'inset(0 0 0% 0)' });
 
   var heros = couper($('.hero-title'));
-  gsap.set(heros.lines, { yPercent: 115 });
+  gsap.set(heros.lines, { yPercent: 130 });
   intro.to(heros.lines, { yPercent: 0, duration: 1.5, stagger: .1 }, 2.45)
     .fromTo('.hero .fade-in', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 1.2, stagger: .08 }, 2.8)
     .from('.nav', { y: -30, opacity: 0, duration: 1.2 }, 2.7)
@@ -156,7 +156,7 @@
   $$('.split').forEach(function (el) {
     if (el.classList.contains('hero-title')) return;
     var s = couper(el);
-    gsap.from(s.lines, { yPercent: 115, duration: 1.4, stagger: .1, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 85%' } });
+    gsap.from(s.lines, { yPercent: 130, duration: 1.4, stagger: .1, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 85%' } });
   });
   ST.batch('.fade-up', { start: 'top 90%', onEnter: function (els) { gsap.fromTo(els, { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 1.3, stagger: .1, ease: 'expo.out', overwrite: true }); } });
 

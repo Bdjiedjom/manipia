@@ -112,7 +112,7 @@ em { font-style: italic; font-weight: 200; }
 .scroll-hint i { width: 1px; height: 70px; background: linear-gradient(var(--ink-2), transparent); transform-origin: top; animation: descend 2.2s var(--ease) infinite; }
 @keyframes descend { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
 /* lignes découpées par SplitText : masque pour l'effet « monte du bas » */
-.split .line-mask { overflow: hidden; padding-bottom: .08em; margin-bottom: -.08em; }
+.split .line-mask { overflow: hidden; padding-bottom: .24em; margin-bottom: -.24em; }
 
 /* ---- zoom du produit */
 .zoom { position: relative; height: 260vh; }
