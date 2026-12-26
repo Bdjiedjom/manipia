@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manipia — Le laboratoire qui tient dans une classe</title>
+  <meta name="description" content="254 travaux pratiques de physique-chimie et de technologie, de la 6e à la Terminale. Les vraies réactions, les vrais appareils, sans internet. Version Découverte gratuite.">
+  <meta property="og:title" content="Manipia — Le laboratoire qui tient dans une classe">
+  <meta property="og:description" content="254 TP, de la 6e à la Terminale. Les vraies réactions, les vrais appareils, sans internet.">
+  <meta property="og:image" content="https://bdjiedjom.github.io/manipia/video/circuit.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bdjiedjom.github.io/manipia/">
+  <meta name="theme-color" content="#050505">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/icon.png">
+  <link rel="preload" href="fonts/poppins-200.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/poppins-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vendor/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <!-- ============================================ Écran d'ouverture -->
+  <div class="loader" aria-hidden="true">
+    <svg class="loader-flask" viewBox="0 0 64 64" fill="none"><path class="glass" d="M24 6h16M27 6v16L12 52a5 5 0 0 0 4.5 7h31a5 5 0 0 0 4.5-7L37 22V6"/><path class="liq" d="M17 44h30"/></svg>
+    <div class="loader-count"><span class="n">0</span></div>
+    <div class="loader-bar"><i></i></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><div class="cursor-dot"></div><div class="cursor-ring"><span></span></div></div>
+
+  <!-- ============================================ Navigation -->
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Retour en haut">
+      <img class="logo" src="img/logo.svg" alt="Manipia" width="142" height="29">
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#labo" data-hover>Le labo</a>
+      <a href="#classe" data-hover>En classe</a>
+      <a href="#tarifs" data-hover>Tarifs</a>
+      <a href="#questions" data-hover>Questions</a>
+    </nav>
+    <a class="pill pill-light magnet js-telecharger" href="#tarifs" data-hover><span>Essai gratuit</span></a>
+  </header>
+
+  <main id="top">
+    <!-- ============================================ Héros -->
+    <section class="hero">
+      <div class="orb orb-a" aria-hidden="true"></div>
+      <div class="orb orb-b" aria-hidden="true"></div>
+      <p class="hero-kicker fade-in">Physique-chimie · Technologie · 6e → Terminale</p>
+      <h1 class="hero-title split">Le laboratoire<br>qui tient <em>dans</em><br>une classe.</h1>
+      <div class="hero-foot">
+        <p class="hero-lead fade-in">254 travaux pratiques. Les vraies réactions, les vrais appareils, les vraies mesures — projetés au tableau, sans internet.</p>
+        <div class="hero-cta fade-in">
+          <a class="pill pill-accent magnet js-telecharger" href="#tarifs" data-hover><span>Télécharger la version Découverte</span></a>
+          <a class="pill pill-ghost magnet" href="#tarifs" data-hover><span>Voir les tarifs</span></a>
+        </div>
+      </div>
+      <div class="scroll-hint fade-in" aria-hidden="true"><span>Défiler</span><i></i></div>
+    </section>
+
+    <!-- ============================================ Le produit, du petit au plein écran -->
+    <section class="zoom" aria-label="Aperçu du logiciel">
+      <div class="zoom-stage">
+        <figure class="zoom-frame" data-cursor="Regarder">
+          <video class="clip" src="video/circuit.mp4" poster="video/circuit.jpg" muted loop playsinline preload="metadata" aria-label="Le logiciel en action : les fils se posent, la lampe s’allume, le multimètre mesure 72,3 mA et le courant circule"></video>
+        </figure>
+        <p class="zoom-caption"><span>Un vrai circuit.</span> <span>Un vrai multimètre.</span> <span>Une vraie mesure.</span></p>
+      </div>
+    </section>
+
+    <!-- ============================================ Manifeste : les mots s'allument -->
+    <section class="manifesto" id="labo">
+      <p class="eyebrow">Le principe</p>
+      <p class="manifesto-text words">On ne regarde pas une animation. On sort le matériel de l’armoire, on tire les fils, on verse, on mesure. Les réactions suivent la vraie chimie, les appareils réagissent comme au labo, et chaque étape se valide quand l’expérience est réellement réussie.</p>
+    </section>
+
+    <!-- ============================================ Galerie horizontale -->
+    <section class="hgallery" aria-label="Les disciplines">
+      <div class="hg-track">
+        <article class="hg-intro">
+          <p class="eyebrow">Tout le programme</p>
+          <h2 class="h-display split">Quatre labos.<br><em>Un seul</em> logiciel.</h2>
+          <p class="muted hg-hint">Faites défiler <span aria-hidden="true">→</span></p>
+        </article>
+        <article class="panel" data-cursor="Électricité">
+          <div class="panel-img"><video class="clip" src="video/circuit.mp4" poster="video/circuit.jpg" muted loop playsinline preload="none" aria-label="Montage d’un circuit : les fils se posent, la lampe s’allume, le courant circule"></video></div>
+          <div class="panel-txt"><span class="panel-no">01</span><h3>Électricité</h3><p>Circuits, loi d’Ohm, oscilloscope, diodes, transistors, condensateurs, induction.</p></div>
+        </article>
+        <article class="panel" data-cursor="Chimie">
+          <div class="panel-img"><video class="clip" src="video/chimie.mp4" poster="video/chimie.jpg" muted loop playsinline preload="none" aria-label="Paillasse de chimie : versements, précipité bleu, ion fer III révélé en rouge, précipité jaune d’iodure de plomb sous la loupe"></video></div>
+          <div class="panel-txt"><span class="panel-no">02</span><h3>Chimie</h3><p>Tests d’ions, dosages, pH, précipités, combustions, électrolyse, chimie organique.</p></div>
+        </article>
+        <article class="panel" data-cursor="Optique">
+          <div class="panel-img"><video class="clip" src="video/optique.mp4" poster="video/optique.jpg" muted loop playsinline preload="none" aria-label="Banc d’optique : la lentille glisse et l’image devient nette sur l’écran"></video></div>
+          <div class="panel-txt"><span class="panel-no">03</span><h3>Optique</h3><p>Réfraction, lentilles minces, formation des images, spectres et interférences.</p></div>
+        </article>
+        <article class="panel" data-cursor="Accueil">
+          <div class="panel-img"><img src="img/accueil.jpg" alt="Accueil du logiciel : les classes de la 6e à la Terminale" loading="lazy"></div>
+          <div class="panel-txt"><span class="panel-no">04</span><h3>Mécanique &amp; technologie</h3><p>Forces, ressorts, projectiles ; dessin technique et maquettes pour le collège.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================ Chiffres -->
+    <section class="numbers" aria-label="En chiffres">
+      <div class="num"><b data-count="254">254</b><span>travaux pratiques</span></div>
+      <div class="num"><b data-count="7">7</b><span>classes, de la 6e<br>à la Terminale</span></div>
+      <div class="num"><b data-count="60">60</b><span>réactifs sur la<br>paillasse libre</span></div>
+      <div class="num"><b data-count="100" data-suffix="%">100%</b><span>hors ligne</span></div>
+    </section>
+
+    <!-- ============================================ Défilé réactif à la vitesse -->
+    <section class="velo" aria-label="Quelques TP inclus">
+      <div class="velo-row"><div class="velo-inner">Électrisation <i>✦</i> Loi des nœuds <i>✦</i> Pluie d’or <i>✦</i> Oscilloscope <i>✦</i> Lentilles minces <i>✦</i> Électrolyse <i>✦</i>&nbsp;</div></div>
+      <div class="velo-row out"><div class="velo-inner">Dosage acide-base <i>✦</i> Circuit RL <i>✦</i> Interférences <i>✦</i> Bleu de Prusse <i>✦</i> Force de Laplace <i>✦</i>&nbsp;</div></div>
+    </section>
+
+    <!-- ============================================ En classe -->
+    <section class="classe" id="classe">
+      <div class="classe-txt">
+        <p class="eyebrow">Pensé pour la projection</p>
+        <h2 class="h-display split">Pas de PC<br>pour les élèves ?<br><em>Un tableau</em> suffit.</h2>
+        <p class="muted big fade-up">L’ordinateur du professeur, un vidéoprojecteur : toute la classe voit la paillasse. Les élèves prévoient, l’un d’eux manipule, la classe confronte.</p>
+        <ul class="ticks">
+          <li class="fade-up"><b>F11</b> Plein écran, volets repliés : l’expérience occupe tout le tableau.</li>
+          <li class="fade-up"><b>Thème clair</b> Lisible au fond d’une salle éclairée.</li>
+          <li class="fade-up"><b>Questions</b> Corrigées, à faire voter à main levée.</li>
+          <li class="fade-up"><b>Compte rendu</b> Mesures et graphiques prêts à imprimer.</li>
+        </ul>
+      </div>
+      <figure class="classe-img" data-cursor="Au tableau"><img src="img/projection.jpg" alt="Le même TP en thème clair, tel qu’il apparaît au vidéoprojecteur" loading="lazy"></figure>
+    </section>
+
+    <!-- ============================================ Tarifs -->
+    <section class="pricing" id="tarifs">
+      <div class="sec-head">
+        <p class="eyebrow">Tarifs</p>
+        <h2 class="h-display split">Payez une fois.<br><em>Pour toujours.</em></h2>
+        <p class="muted fade-up">Licence définitive par ordinateur · Mises à jour 1.x incluses</p>
+      </div>
+      <div class="plans">
+        <article class="plan tilt fade-up">
+          <h3>Découverte</h3>
+          <p class="price"><b>0</b><span>FCFA</span></p>
+          <p class="plan-note">Pour essayer en classe, sans limite de durée.</p>
+          <ul><li>36 TP ouverts</li><li>Toutes les fonctions</li><li>Sans internet</li></ul>
+          <a class="pill pill-ghost wide js-telecharger" href="#acheter" data-hover><span>Télécharger</span></a>
+        </article>
+        <article class="plan plan-star tilt fade-up">
+          <span class="tag">Le plus choisi</span>
+          <h3>Professeur</h3>
+          <p class="price"><b>25 000</b><span>FCFA</span></p>
+          <p class="plan-note">L’ordinateur du professeur, une fois pour toutes.</p>
+          <ul><li>Les 254 TP et la paillasse libre</li><li>1 PC, licence définitive</li><li>Mises à jour 1.x gratuites</li><li>Changement de PC offert chaque année</li></ul>
+          <a class="pill pill-accent wide js-commander" data-offre="la Licence Professeur" href="#acheter" data-hover><span>Commander</span></a>
+        </article>
+        <article class="plan tilt fade-up">
+          <h3>Établissement</h3>
+          <p class="price"><b>60 000</b><span>FCFA</span></p>
+          <p class="plan-note">Salle de projection, labo et département.</p>
+          <ul><li>Tout ce qui est dans Professeur</li><li>3 PC du même établissement</li><li>15 000 FCFA par PC en plus</li></ul>
+          <a class="pill pill-ghost wide js-commander" data-offre="le Pack Établissement" href="#acheter" data-hover><span>Commander</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================ Acheter -->
+    <section class="buy" id="acheter">
+      <div class="sec-head">
+        <p class="eyebrow">Acheter</p>
+        <h2 class="h-display split">Activé en<br><em>trois messages.</em></h2>
+      </div>
+      <div class="steps">
+        <svg class="steps-line" viewBox="0 0 1000 4" preserveAspectRatio="none" aria-hidden="true"><path d="M0 2H1000"/></svg>
+        <div class="step fade-up"><span class="step-n">1</span><h3>Payez</h3><p>Par Mobile Money<span class="js-momo"></span>. Gardez la référence.</p></div>
+        <div class="step fade-up"><span class="step-n">2</span><h3>Envoyez</h3><p>« Activer la licence » prépare le message WhatsApp avec le code du PC.</p></div>
+        <div class="step fade-up"><span class="step-n">3</span><h3>Activez</h3><p>Collez la clé reçue : les 254 TP s’ouvrent, sans internet.</p></div>
+      </div>
+      <div class="buy-cta fade-up">
+        <a class="pill pill-accent magnet js-commander" data-offre="la Licence Professeur" href="#acheter" data-hover><span>Commander sur WhatsApp</span></a>
+        <a class="pill pill-ghost magnet js-telecharger" href="#acheter" data-hover><span>Version Découverte</span></a>
+      </div>
+    </section>
+
+    <!-- ============================================ Questions -->
+    <section class="faq" id="questions">
+      <div class="sec-head left">
+        <p class="eyebrow">Questions</p>
+        <h2 class="h-display split">Ce que demandent<br><em>les professeurs.</em></h2>
+      </div>
+      <div class="faq-list">
+        <details class="fade-up"><summary data-hover>Faut-il internet ?</summary><div class="faq-a"><p>Non. Une fois installé, le logiciel fonctionne entièrement hors ligne, activation comprise.</p></div></details>
+        <details class="fade-up"><summary data-hover>Quel ordinateur faut-il ?</summary><div class="faq-a"><p>Windows 10 ou 11 en 64 bits, 4 Go de mémoire au moins (8 Go conseillés pour la 3D) et 300 Mo d’espace libre.</p></div></details>
+        <details class="fade-up"><summary data-hover>Les TP suivent-ils le programme ?</summary><div class="faq-a"><p>Oui. Les TP du lycée reprennent ceux du guide de physique-chimie, classe par classe ; le collège couvre la physique-chimie et la technologie de la 6e à la 3e.</p></div></details>
+        <details class="fade-up"><summary data-hover>Une licence pour plusieurs ordinateurs ?</summary><div class="faq-a"><p>La licence Professeur couvre un PC ; le pack Établissement en couvre trois, puis 15 000 FCFA par PC supplémentaire.</p></div></details>
+        <details class="fade-up"><summary data-hover>Et si mon ordinateur tombe en panne ?</summary><div class="faq-a"><p>Envoyez l’ancienne clé et le code du nouveau PC : une nouvelle clé vous est envoyée gratuitement, une fois par an.</p></div></details>
+        <details class="fade-up"><summary data-hover>Et si je suis bloqué ?</summary><div class="faq-a"><p>Le bouton « Aide » du logiciel répond aux problèmes courants et prépare un message WhatsApp avec les informations utiles. Vous n’avez plus qu’à décrire le problème.</p></div></details>
+        <details class="fade-up"><summary data-hover>Un avertissement de Windows à l’installation ?</summary><div class="faq-a"><p>C’est normal pour un logiciel récent : « Informations complémentaires », puis « Exécuter quand même ».</p></div></details>
+      </div>
+    </section>
+
+    <!-- ============================================ Appel final -->
+    <section class="final">
+      <p class="eyebrow">Prêt ?</p>
+      <h2 class="final-title"><span class="fill-text">Votre prochain TP</span><br><em class="fill-text">commence ici.</em></h2>
+      <div class="buy-cta">
+        <a class="pill pill-accent magnet big js-telecharger" href="#acheter" data-hover><span>Télécharger gratuitement</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <p>Physique-chimie et technologie · 6e → Terminale · Hors ligne</p>
+      <a href="#top" class="to-top" data-hover>Haut de page ↑</a>
+    </div>
+    <p class="wordmark" aria-hidden="true"><img src="img/mot.svg" alt=""></p>
+    <p class="legal">© 2026 <span data-nom>Manipia</span>. Tous droits réservés.</p>
+  </footer>
+
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/SplitText.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
