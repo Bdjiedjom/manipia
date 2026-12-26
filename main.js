@@ -10,7 +10,7 @@
      WHATSAPP    : numéro du vendeur au format international, chiffres seuls (ex. 22890000000)
      MOMO        : numéros Mobile Money (Moov Money, Mixx by Yas) affichés dans « Acheter »
      TELECHARGER : lien direct vers l'installateur sur GitHub ; à changer à chaque nouvelle version */
-  var CONFIG = { NOM: 'Manipia', WHATSAPP: '22896868468', MOMO: 'Moov Money\u00a096\u00a086\u00a084\u00a068 · Mixx by Yas\u00a070\u00a001\u00a076\u00a043', TELECHARGER: 'https://github.com/Bdjiedjom/manipia/releases/download/v1.0.0/Manipia-Setup-1.0.0.exe' };
+  var CONFIG = { NOM: 'Manipia', WHATSAPP: '22896868468', MOMO: 'Moov Money\u00a096\u00a086\u00a084\u00a068 · Mixx by Yas\u00a070\u00a001\u00a076\u00a043', TELECHARGER: 'https://github.com/Bdjiedjom/manipia/releases/download/v1.0.1/Manipia-Setup-1.0.1.exe' };
 
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
