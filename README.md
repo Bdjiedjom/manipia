@@ -14,6 +14,10 @@ Il faut Windows 10 ou 11 en 64 bits, 4 Go de mémoire (8 Go conseillés) et 300 
 
 Si Windows affiche un avertissement à l'installation : « Informations complémentaires », puis « Exécuter quand même ».
 
+## Guide d'utilisation
+
+[**Lire le guide pour les professeurs**](GUIDE.md) : installer, conduire un TP en projection, manipuler le matériel, activer la licence.
+
 Le fichier `version.json` sert à l'application pour annoncer ses nouvelles versions. Il n'y a rien à en faire.
 
 ---
